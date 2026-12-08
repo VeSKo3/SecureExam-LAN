@@ -1,0 +1,5 @@
+{
+  "name": "secureexam-cpp",
+  "version": "0.1.0",
+  "dependencies": [ "asio", "msgpack", "openssl", "catch2", "nlohmann-json" ]
+}

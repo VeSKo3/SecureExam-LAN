@@ -1,0 +1,54 @@
+# Python environments, bytecode, caches, and coverage
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Private examination material and local server identity
+/teacher-data/*
+!/teacher-data/README.md
+/question-paper-generator/generated_question_papers/
+/question-paper-generator/assets/rendered_preview_*.png
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# C++ dependencies and generated build products
+/secureexam-cpp/vcpkg/
+/secureexam-cpp/vcpkg_installed/
+/secureexam-cpp/build/
+/secureexam-cpp/review_test_results.txt
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.dll
+*.pdb
+*.obj
+
+# Local editor settings and temporary output
+.vscode/
+.vs/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+/tmp/*
+!/tmp/.gitkeep
