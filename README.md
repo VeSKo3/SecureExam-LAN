@@ -82,3 +82,5 @@ The first command covers paper allocation, key release, exam configuration and s
 | [`student-side/`](student-side/) | [Student Portal setup and workflow](student-side/README.md) |
 | [`common/`](common/) | SQLite submission storage and shared file handling |
 | [`secureexam-cpp/`](secureexam-cpp/) | [C++ implementation and build instructions](secureexam-cpp/README.md) |
+
+Exam workflow and security documentation co-authored by [@SahaScripts](https://github.com/SahaScripts).
